@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+#carton {
+    display: grid;
+    grid-template-columns: repeat(5, 70px);
+    gap: 8px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+
+.casilla {
+    width: 70px;
+    height: 70px;
+    background: white;
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+    font-weight: bold;
+
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+
+    cursor: pointer;
+}
+
+
+.marcada {
+    background: green;
+    color: white;
+}
